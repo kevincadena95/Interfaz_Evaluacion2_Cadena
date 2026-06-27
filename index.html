@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<link rel="stylesheet" href="style.css">
+<head>
+    <meta charset="UTF-8">
+    <title>Interfaz Eventos</title>
+</head>
+<body>
+
+    <h1>Gestión de Eventos y Ponentes</h1>
+
+    <section class="contenedor">
+        <h2>Registrar nuevo evento</h2>
+
+        <label>Nombre del evento:</label>
+        <input type="text" id="nombre" placeholder="Ej: Conferencia de Java">
+
+        <label>Tipo:</label>
+        <input type="text" id="tipo" placeholder="Ej: Conferencia, Hackathon, Taller">
+
+        <label>Fecha:</label>
+        <input type="text" id="fecha" placeholder="Ej: 2026-07-10">
+
+        <label>Capacidad:</label>
+        <input type="number" id="capacidad" placeholder="Ej: 100">
+
+        <label>Ponente:</label>
+        <select id="ponente">
+            <option value="">Seleccione un ponente</option>
+        </select>
+
+        <button onclick="guardarEvento()">Registrar evento</button>
+    </section>
+
+    <section class="contenedor">
+        <h2>Eliminar evento por id</h2>
+
+        <label>ID del evento:</label>
+        <input type="number" id="idEliminar" placeholder="Ej: 1">
+
+        <button onclick="eliminarEventoPorId()">Eliminar evento</button>
+    </section>
+
+    <section class="contenedor">
+        <h2>Lista de eventos</h2>
+
+        <button onclick="listarEventos()">Actualizar lista</button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre del evento</th>
+                    <th>Tipo</th>
+                    <th>Fecha</th>
+                    <th>Capacidad</th>
+                    <th>Ponente asociado</th>
+                </tr>
+            </thead>
+            <tbody id="tablaEventos">
+            </tbody>
+        </table>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
